@@ -1,0 +1,21 @@
+{
+    "Form": {
+        "title": "مولّد التثقيف الصحي",
+        "condition": "الحالة",
+        "language": "اللغة",
+        "readingLevel": "مستوى القراءة",
+        "sources": "المصادر",
+        "addSource": "إضافة مصدر",
+        "remove": "إزالة",
+        "basic": "أساسي",
+        "intermediate": "متوسط",
+        "advanced": "متقدم",
+        "submit": "توليد",
+        "errors": {
+            "conditionRequired": "الحالة مطلوبة",
+            "languageRequired": "اللغة مطلوبة",
+            "readingLevelRequired": "مستوى القراءة مطلوب",
+            "invalidSource": "من فضلك أدخل رابط مصدر "
+        }
+    }
+}

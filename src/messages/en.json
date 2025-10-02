@@ -1,0 +1,21 @@
+{
+    "Form": {
+        "title": "Patient Education Generator",
+        "condition": "Condition",
+        "language": "Language",
+        "readingLevel": "Reading Level",
+        "sources": "Sources",
+        "addSource": "Add Source",
+        "remove": "Remove",
+        "basic": "Basic",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "submit": "Generate",
+        "errors": {
+            "conditionRequired": "Condition is required",
+            "languageRequired": "Language is required",
+            "readingLevelRequired": "reading Level is required",
+            "invalidSource": "Please enter a source URL"
+        }
+    }
+}
